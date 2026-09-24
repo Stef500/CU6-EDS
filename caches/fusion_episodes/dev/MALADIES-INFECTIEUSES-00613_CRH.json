@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1446,
+     1458,
+     1462,
+     1474
+    ],
+    "bacterie": "S.aureus",
+    "site_primaire": "Surinfection pulmonaire",
+    "justification": "Surinfection pulmonaire bactériémiante à SAMS ; hémocultures 01/10 positives S.aureus."
+   }
+  ]
+ }
+}

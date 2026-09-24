@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1037,
+     1040,
+     1051,
+     1057,
+     1065
+    ],
+    "bacterie": "Streptococcus pyogenes",
+    "site_primaire": "point de départ cutané intertrigo",
+    "justification": "Érysipèle jambe gauche compliqué d'une bactériémie non compliquée à Streptococcus pyogenes, point de départ cutané intertrigo"
+   }
+  ]
+ }
+}

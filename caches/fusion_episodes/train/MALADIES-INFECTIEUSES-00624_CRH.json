@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     758,
+     762,
+     765,
+     767,
+     772
+    ],
+    "bacterie": "S.capitis",
+    "site_primaire": "thrombophlébite superficielle",
+    "justification": "Hémocultures 10-11/10 positives à S.capitis oxa-R ; Bactériémie sur thrombophlébite superficielle sur VVP"
+   }
+  ]
+ }
+}

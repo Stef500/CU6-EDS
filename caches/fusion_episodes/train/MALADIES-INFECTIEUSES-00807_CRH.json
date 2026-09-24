@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     707,
+     713
+    ],
+    "bacterie": "E.coli",
+    "site_primaire": "Pyélonéphrite",
+    "justification": "Pyélonéphrite à E.coli sauvage bactériémiante."
+   }
+  ]
+ }
+}

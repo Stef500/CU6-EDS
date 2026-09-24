@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     819,
+     829,
+     835
+    ],
+    "bacterie": "Escherichia coli",
+    "site_primaire": "Prostatite",
+    "justification": "Monsieur Bernard Chouquet a été hospitalisé pour une prostatite aiguë compliquée d'un sepsis à Escherichia coli sauvage, avec bactériémie documentée sur les hémocultures d'entrée."
+   }
+  ]
+ }
+}

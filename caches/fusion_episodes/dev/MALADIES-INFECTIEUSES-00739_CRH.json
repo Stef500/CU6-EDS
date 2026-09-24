@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     881,
+     885,
+     887,
+     892
+    ],
+    "bacterie": "E.coli",
+    "site_primaire": "sur translocation digestive",
+    "justification": "Bactériémie sur translocation digestive à E.coli d'évolution favorable par CEFTRIAXONE puis AMOXICILLINE IV 5j."
+   }
+  ]
+ }
+}

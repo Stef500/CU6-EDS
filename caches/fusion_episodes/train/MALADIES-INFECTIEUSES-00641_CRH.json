@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1064,
+     1048,
+     1060,
+     1053
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "pneumopathie d'inhalation",
+    "justification": "Grippe saisonnière compliquée d'une pneumopathie d'inhalation basale droite et d'une bactériémie non compliquée à Streptococcus pneumoniae"
+   }
+  ]
+ }
+}

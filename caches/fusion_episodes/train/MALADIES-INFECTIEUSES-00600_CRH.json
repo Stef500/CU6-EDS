@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     966,
+     969,
+     974
+    ],
+    "bacterie": "K. pneumoniae",
+    "site_primaire": "Infection urinaire masculine",
+    "justification": "Infection urinaire masculine bactériémiante documentée à K. pneumoniae BLSE"
+   }
+  ]
+ }
+}

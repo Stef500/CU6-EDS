@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     806,
+     811,
+     813,
+     815
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "pneumopathie",
+    "justification": "Grippe compliquée d'une pneumopathie et de bactériémie à Streptococcus pneumoniae d'origine pulmonaire."
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1897,
+     1905,
+     1914,
+     1924
+    ],
+    "bacterie": "Pneumocoque",
+    "site_primaire": "pneumopathie aiguë communautaire",
+    "justification": "Patiente de 53 ans présentant une pneumopathie aiguë communautaire oxygéno-requérante à Pneumocoque avec bactériémie associée, sur une exacerbation de BPCO Gold 3."
+   }
+  ]
+ }
+}

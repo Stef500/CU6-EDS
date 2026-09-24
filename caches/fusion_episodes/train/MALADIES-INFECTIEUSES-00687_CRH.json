@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     537,
+     534,
+     532
+    ],
+    "bacterie": "staphylocoque aureus",
+    "site_primaire": "érysipèle",
+    "justification": "Hémocultures positives à staphylocoque aureus ; érysipèle ; hémoculture."
+   }
+  ]
+ }
+}

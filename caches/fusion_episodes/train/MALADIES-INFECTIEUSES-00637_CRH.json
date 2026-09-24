@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     898,
+     911
+    ],
+    "bacterie": "E. coli",
+    "site_primaire": "pyélonéphrite aiguë",
+    "justification": "Sur le plan infectieux, pyélonéphrite aiguë droite à E. coli sauvage compliquée d'un abcès rénal droit de 45 mm et d'une bactériémie."
+   }
+  ]
+ }
+}

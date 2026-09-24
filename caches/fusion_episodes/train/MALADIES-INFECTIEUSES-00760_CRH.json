@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     721,
+     712,
+     713
+    ],
+    "bacterie": "MSSA",
+    "site_primaire": "surinfection cutanée",
+    "justification": "Hémocultures périphériques 2 paires positives à Staphylococcus aureus méti-S (MSSA), découverte d'une bactériémie à MSSA, probablement secondaire à une surinfection cutanée du tronc."
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     635,
+     640
+    ],
+    "bacterie": "E. coli",
+    "site_primaire": "PNA",
+    "justification": "PNA bactériémiante à E. coli récente (17/10), traitée par 7 jours d'OFLOCET"
+   }
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     911,
+     914,
+     915,
+     918,
+     923,
+     924,
+     925
+    ],
+    "bacterie": "S.epidermidis",
+    "site_primaire": "veinite",
+    "justification": "Bactériémie à S.epidermidis méti-R sur veinite"
+   }
+  ]
+ }
+}

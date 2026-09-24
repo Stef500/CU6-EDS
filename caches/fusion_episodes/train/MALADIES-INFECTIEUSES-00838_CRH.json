@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1807,
+     1813,
+     1795,
+     1823
+    ],
+    "bacterie": "Staphylococcus aureus",
+    "site_primaire": "d'endoprothèse aortique",
+    "justification": "Hémocultures ; d'hémocultures ; Staphylococcus aureus ; SAMS ; Cocci Gram positif en amas ; Bactériémie ; hématogène ; d'endoprothèse aortique ; porte d'entrée cutanée ; furoncle."
+   }
+  ]
+ }
+}

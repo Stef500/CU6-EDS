@@ -1,0 +1,113 @@
+# Entrainement du NER CU6 par ``cu6 entrainer`` (edsnlp.train).
+# vars.* et train.max_steps sont fixes par la commande.
+vars:
+  train: data/entrainement/train
+  dev: data/entrainement/dev
+  sortie: artifacts
+
+nlp:
+  '@core': pipeline
+  lang: eds
+  components:
+    ner:
+      '@factory': eds.ner_crf
+      mode: joint
+      target_span_getter: gold_spans
+      span_setter: [ "ents", "*" ]
+      infer_span_setter: true
+      embedding:
+        '@factory': eds.text_cnn
+        kernel_sizes: [ 3 ]
+        embedding:
+          '@factory': eds.transformer
+          model: camembert-base
+          window: 128
+          stride: 96
+
+scorer:
+  ner:
+    '@metrics': eds.ner_exact
+    span_getter: ${ nlp.components.ner.target_span_getter }
+
+optimizer:
+  "@core": optimizer
+  module: ${ nlp }
+  optim: adamw
+  groups:
+    - selector: "ner[.]embedding[.]embedding"
+      lr:
+        '@schedules': linear
+        warmup_rate: 0.1
+        start_value: 0
+        max_value: 5e-5
+    - selector: ".*"
+      lr:
+        '@schedules': linear
+        warmup_rate: 0.1
+        start_value: 3e-4
+        max_value: 3e-4
+  total_steps: ${ train.max_steps }
+
+train_data:
+  - data:
+      '@readers': standoff
+      path: ${ vars.train }
+      converter:
+        - '@factory': eds.standoff_dict2doc
+          span_setter: gold_spans
+        - '@factory': eds.split
+          nlp: null
+          max_length: 300
+          regex: '\n\n+'
+    shuffle: dataset
+    batch_size: 8 docs
+    pipe_names: [ "ner" ]
+
+val_data:
+  '@readers': standoff
+  path: ${ vars.dev }
+  converter:
+    - '@factory': eds.standoff_dict2doc
+      span_setter: gold_spans
+    - '@factory': eds.split
+      nlp: null
+      max_length: 300
+      regex: '\n\n+'
+
+loggers:
+  - '@loggers': csv
+    logging_dir: ${ vars.sortie }
+  - '@loggers': rich
+    fields:
+      step: {}
+      (.*)loss:
+        goal: lower_is_better
+        format: "{:.2e}"
+        goal_wait: 2
+      lr:
+        format: "{:.2e}"
+      speed/(.*):
+        format: "{:.2f}"
+        name: \1
+      "(.*?)/micro/(f|r|p)$":
+        goal: higher_is_better
+        format: "{:.2%}"
+        goal_wait: 1
+        name: \1_\2
+      grad_norm/__all__:
+        format: "{:.2e}"
+        name: grad_norm
+
+train:
+  nlp: ${ nlp }
+  output_dir: ${ vars.sortie }
+  train_data: ${ train_data }
+  val_data: ${ val_data }
+  max_steps: 1000
+  validation_interval: ${ train.max_steps//10 }
+  grad_max_norm: 1.0
+  scorer: ${ scorer }
+  optimizer: ${ optimizer }
+  logger: ${ loggers }
+  num_workers: 2
+  mixed_precision: fp16

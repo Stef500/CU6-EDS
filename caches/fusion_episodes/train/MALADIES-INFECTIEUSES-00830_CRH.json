@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1829,
+     1818,
+     1835
+    ],
+    "bacterie": "Staphylococcus epidermidis",
+    "site_primaire": "VVP",
+    "justification": "Hémocultures périphériques du 27/11: 1 flacon/2 positif à Staphylococcus epidermidis méti-R ; Culture de VVP du 27/11: positive à S. epidermidis ; Une hémoculture périphérique et la culture du KT reviennent positifs à S. epidermidis méti-R."
+   }
+  ]
+ }
+}

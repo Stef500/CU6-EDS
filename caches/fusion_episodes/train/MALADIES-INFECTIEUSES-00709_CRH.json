@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1971,
+     1976,
+     1992,
+     2001
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "d'otite moyenne aiguë droite",
+    "justification": "Méningite purulente bactériémiante à Pneumocoque sur porte d'entrée ORL à type d'otite moyenne aiguë droite sur otite moyenne chronique cholestéatomateuse."
+   }
+  ]
+ }
+}

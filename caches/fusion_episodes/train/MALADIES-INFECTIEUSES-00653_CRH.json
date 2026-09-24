@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     844,
+     851
+    ],
+    "bacterie": "E. coli",
+    "site_primaire": "infection urinaire masculine",
+    "justification": "hémocultures et bactériémie avec E. coli et site primaire infection urinaire masculine."
+   }
+  ]
+ }
+}

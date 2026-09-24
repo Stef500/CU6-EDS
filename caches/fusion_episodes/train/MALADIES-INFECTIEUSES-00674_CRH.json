@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     600,
+     606,
+     608,
+     610,
+     613
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "pneumopathie",
+    "justification": "Deux hémocultures du 4 et du 05/01 positives pour S. pneumoniae orientent vers une bactériémie d'origine pulmonaire, compliquant la grippe confirmée par PCR influenza A."
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     742,
+     747
+    ],
+    "bacterie": "H. influenzae",
+    "site_primaire": "pneumopathie",
+    "justification": "pneumopathie lobaire inférieure droite à H. influenzae bactériémiante ; Hémocultures: 1 flacon/4 positif à H. influenzae."
+   }
+  ]
+ }
+}

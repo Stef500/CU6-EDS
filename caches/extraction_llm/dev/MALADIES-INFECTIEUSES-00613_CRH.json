@@ -1,0 +1,13 @@
+{
+  "model": "gpt-5",
+  "reponse": {
+    "triplets": [
+      {
+        "bacteriemie": "hémocultures 01/10 positives",
+        "bacterie": "S.aureus méticilline sensible (sauvage par ailleurs)",
+        "site_primaire": "Surinfection pulmonaire",
+        "evidence": "hémocultures 01/10 positives S.aureus méticilline sensible (sauvage par ailleurs) ; Surinfection pulmonaire bactériémiante à SAMS"
+      }
+    ]
+  }
+}

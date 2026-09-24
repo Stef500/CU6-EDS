@@ -1,0 +1,20 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1041,
+     1043,
+     1052,
+     1058,
+     1060,
+     1069
+    ],
+    "bacterie": "Escherichia coli",
+    "site_primaire": "pyélonéphrite aiguë droite",
+    "justification": "Bactériémie à Escherichia coli secondaire à un foyer urinaire."
+   }
+  ]
+ }
+}

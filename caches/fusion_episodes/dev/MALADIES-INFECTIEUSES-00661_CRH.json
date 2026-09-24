@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     966,
+     968,
+     973
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "d'origine pulmonaire",
+    "justification": "La documentation microbiologique a confirmé une bactériémie pneumococcique d'origine pulmonaire."
+   }
+  ]
+ }
+}

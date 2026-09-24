@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     955,
+     940,
+     958,
+     943,
+     963
+    ],
+    "bacterie": "Escherichia coli",
+    "site_primaire": "Pneumopathie d'inhalation",
+    "justification": "La bactériémie est interprétée comme secondaire à la pneumopathie d'inhalation, point de départ pulmonaire, sans signe de complication (hémocultures de contrôle négatives, pas d'endocardite)."
+   }
+  ]
+ }
+}

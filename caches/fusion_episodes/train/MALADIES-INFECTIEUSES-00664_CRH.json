@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     890,
+     899,
+     903
+    ],
+    "bacterie": "Staphylococcus aureus",
+    "site_primaire": "Érysipèle",
+    "justification": "Monsieur Tremeur Couriol a été hospitalisé pour un sepsis à Staphylococcus aureus sensible à la méticilline, secondaire à un érysipèle profond du membre inférieur gauche, avec bactériémie confirmée."
+   }
+  ]
+ }
+}

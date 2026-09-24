@@ -1,0 +1,15 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     405
+    ],
+    "bacterie": "staphylocoque epidermidis",
+    "site_primaire": null,
+    "justification": "hémocultures positives prélevées le 19/11 à staphylocoque epidermidis une paire en 23 heures"
+   }
+  ]
+ }
+}

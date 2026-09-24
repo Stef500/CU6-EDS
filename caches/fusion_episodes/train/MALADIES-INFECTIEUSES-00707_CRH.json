@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1504,
+     1509,
+     1495,
+     1493
+    ],
+    "bacterie": "E. coli",
+    "site_primaire": "Pyélonéphrite aiguë simple",
+    "justification": "Pyélonéphrite aiguë simple à E. coli multi-sensible avec bactériémie associée, traitée par CEFTRIAXONE IV relayée par AMOXICILLINE pour un total de 7 jours."
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1401,
+     1406,
+     1409,
+     1412,
+     1419
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "pneumonie",
+    "justification": "Infection respiratoire à SARS-CoV-2 compliquée d'une pneumonie lobaire inférieure droite avec bactériémie à Streptococcus pneumoniae, SDRA modéré"
+   }
+  ]
+ }
+}

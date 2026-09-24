@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1750,
+     1759,
+     1765,
+     1768
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "Pneumopathie aiguë communautaire",
+    "justification": "Même bactérie ('Streptococcus pneumoniae' / 'Pneumocoque') et même site ('Pneumopathie aiguë communautaire') durant la même hospitalisation."
+   }
+  ]
+ }
+}

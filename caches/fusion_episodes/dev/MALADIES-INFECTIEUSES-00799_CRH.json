@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     728,
+     721,
+     722
+    ],
+    "bacterie": "E.coli",
+    "site_primaire": "infection urinaire masculine",
+    "justification": "Hémocultures du 24/11 : positives à E.coli sauvage ; Les hémocultures du 24/11 reviennent positives à E.coli sauvage ; infection urinaire masculine bactériémiante à E.coli sauvage."
+   }
+  ]
+ }
+}

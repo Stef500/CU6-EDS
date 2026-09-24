@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     803,
+     814
+    ],
+    "bacterie": "Proteus mirabilis",
+    "site_primaire": "PNA droite à risque de complications",
+    "justification": "Hémocultures: Proteus mirabilis ; bactériémiante ; PNA droite à risque de complications."
+   }
+  ]
+ }
+}

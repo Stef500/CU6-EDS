@@ -1,0 +1,13 @@
+{
+  "model": "gpt-5",
+  "reponse": {
+    "triplets": [
+      {
+        "bacteriemie": "Hémocultures 04/10 positives",
+        "bacterie": "Streptococcus pyogenes sauvage",
+        "site_primaire": "une porte d'entrée considérée comme une plaie de la jambe",
+        "evidence": "Hémocultures 04/10 positives à Streptococcus pyogenes sauvage. Erysipèle du membre inférieur droit en échec sur probable sous dosage de l'AMOXICILLINE avec une porte d'entrée considérée comme une plaie de la jambe. Bactériémie associée."
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1635,
+     1639,
+     1651,
+     1649,
+     1663,
+     1668
+    ],
+    "bacterie": "Staphylococcus aureus",
+    "site_primaire": "porte d'entrée urinaire",
+    "justification": "Septicémie à Staphylococcus aureus méti-S de porte d'entrée urinaire, sur une infection urinaire sur sonde à demeure."
+   }
+  ]
+ }
+}

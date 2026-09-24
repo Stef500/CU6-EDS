@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1028,
+     1031,
+     1034,
+     1046
+    ],
+    "bacterie": "Escherichia coli",
+    "site_primaire": "Infection urinaire",
+    "justification": "Bactériémie à E. coli d'origine urinaire, sepsis sévère sur terrain fragile."
+   }
+  ]
+ }
+}

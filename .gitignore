@@ -1,0 +1,26 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+*.log
+
+# Donnees, sorties et modeles : jamais versionnes
+data/
+output/
+artifacts/
+logs/
+cu6-eds.zip
+
+# Caches ecrits par les runs (modele local, donnees BactHub) : caches/ ne garde que la reference
+caches/local/
+
+# Caches du split test : il n'est pas public, ses extraits ne se versionnent pas
+caches/*/test/
+caches/*/test.tsv

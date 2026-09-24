@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1928,
+     1934,
+     1942,
+     1948
+    ],
+    "bacterie": "Enterobacter cloacae",
+    "site_primaire": "Pyélonéphrite aiguë",
+    "justification": "Pyélonéphrite aiguë obstructive droite bactériémique à Enterobacter cloacae, et insuffisance rénale aiguë sévère obstructive sur envahissement tumoral."
+   }
+  ]
+ }
+}

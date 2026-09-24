@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1181,
+     1188,
+     1190,
+     1191,
+     1193
+    ],
+    "bacterie": "Salmonella enterica sérovar enteritidis",
+    "site_primaire": "Diarrhée aiguë fébrile",
+    "justification": "Patient présentant une diarrhée aiguë fébrile à Salmonella enterica avec bactériémie associée."
+   }
+  ]
+ }
+}

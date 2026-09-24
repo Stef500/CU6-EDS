@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1261,
+     1243,
+     1258,
+     1253
+    ],
+    "bacterie": "Pseudomonas aeruginosa",
+    "site_primaire": "point de départ pulmonaire",
+    "justification": "Identification à H24, bactériémie à Pseudomonas aeruginosa, point de départ pulmonaire probable."
+   }
+  ]
+ }
+}

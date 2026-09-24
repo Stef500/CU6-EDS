@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     652,
+     657
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "Pneumopathie franche lobaire aiguë",
+    "justification": "Hémocultures: 1 flacon/2 positif à Streptococcus pneumoniae multisensible."
+   }
+  ]
+ }
+}

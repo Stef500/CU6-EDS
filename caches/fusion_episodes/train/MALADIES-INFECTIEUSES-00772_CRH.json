@@ -1,0 +1,15 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     749
+    ],
+    "bacterie": "E. coli",
+    "site_primaire": null,
+    "justification": "Hémoculture: E. coli."
+   }
+  ]
+ }
+}

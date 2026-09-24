@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     786,
+     793,
+     795,
+     802
+    ],
+    "bacterie": "S.pneumoniae",
+    "site_primaire": "pneumopathie",
+    "justification": "Hémocultures S.pneumoniae, bactériémiante pneumopathie."
+   }
+  ]
+ }
+}

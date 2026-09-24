@@ -1,0 +1,13 @@
+{
+  "model": "gpt-5",
+  "reponse": {
+    "triplets": [
+      {
+        "bacteriemie": "Sepsis",
+        "bacterie": "Staphylococcus aureus méticillino-sensible",
+        "site_primaire": "porte d'entrée cutanée sur une plaie infectée de l'orteil droit",
+        "evidence": "Sepsis sur une septicémie à Staphylococcus aureus méticillino-sensible à porte d'entrée cutanée sur une plaie infectée de l'orteil droit."
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1245,
+     1233,
+     1237,
+     1251,
+     1242
+    ],
+    "bacterie": "Escherichia coli",
+    "site_primaire": "Pyélonéphrite",
+    "justification": "Infection urinaire fébrile compliquée d'une pyélonéphrite aiguë droite à risque de complications et d'une bactériémie non compliquée à Escherichia coli chez une patiente de 85 ans hypertendue, fragile sur le plan gériatrique."
+   }
+  ]
+ }
+}

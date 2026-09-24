@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1505,
+     1509,
+     1515
+    ],
+    "bacterie": "Pseudomonas aeruginosa",
+    "site_primaire": "pyélonéphrite",
+    "justification": "Pseudomonas aeruginosa / P. aeruginosa ; hémocultures ; bactériémique ; pyélonéphrite ; survenant sur sonde vésicale à demeure ; ECBU."
+   }
+  ]
+ }
+}

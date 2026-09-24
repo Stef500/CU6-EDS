@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1395,
+     1398,
+     1382,
+     1385,
+     1392
+    ],
+    "bacterie": "Streptococcus dysgalactiae",
+    "site_primaire": "porte d'entrée à type d'intertrigo inter-orteils",
+    "justification": "Érysipèle de jambe gauche sur une porte d'entrée à type d'intertrigo inter-orteils, avec bactériémie non compliquée à Streptococcus dysgalactiae à point de départ cutané."
+   }
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1100,
+     1087,
+     1099,
+     1090,
+     1095,
+     1096
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "pneumopathie franche lobaire aiguë droite",
+    "justification": "Hémocultures prélevées aux urgences: 3 flacons sur 4 positifs ; Hémocultures positives ; bactériémie ; bactériémie ; Streptococcus pneumoniae ; pneumopathie franche lobaire aiguë droite ; SIRS d'origine infectieuse."
+   }
+  ]
+ }
+}

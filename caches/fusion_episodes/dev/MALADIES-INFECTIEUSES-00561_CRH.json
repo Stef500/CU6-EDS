@@ -1,0 +1,15 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     654
+    ],
+    "bacterie": "Staphylococcus epidermidis",
+    "site_primaire": null,
+    "justification": "Les hémocultures du 01/12 retrouvent ½ positive à Staphylococcus epidermidis, pousse en 72h, considéré comme une contamination."
+   }
+  ]
+ }
+}

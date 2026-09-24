@@ -1,0 +1,15 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     672
+    ],
+    "bacterie": "Staphylococcus epidermidis",
+    "site_primaire": null,
+    "justification": "Les hémocultures du 01/12 retrouvent un Staphylococcus epidermidis (½), pas d'antibiogramme réalisé, les hémocultures de contrôle du 03/12 reviennent négatives, le S. epidermidis est finalement considéré comme une contamination."
+   }
+  ]
+ }
+}

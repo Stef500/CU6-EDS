@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1033,
+     1020,
+     1028
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "surinfection bactérienne",
+    "justification": "Pneumopathie grippale bilatérale avec surinfection bactérienne à Streptococcus pneumoniae, bactériémie non compliquée, évoluant vers détresse respiratoire aiguë hypoxémique et choc septique"
+   }
+  ]
+ }
+}

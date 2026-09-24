@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1967,
+     2002
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "Pneumopathie franche lobaire aiguë",
+    "justification": "Pneumopathie franche lobaire aiguë du LIG, hypoxémiante, à Pneumocoque, avec bactériémie associée, faisant découvrir une infection à VIH-1 (CD4 = 280/mm3, 20%)."
+   }
+  ]
+ }
+}

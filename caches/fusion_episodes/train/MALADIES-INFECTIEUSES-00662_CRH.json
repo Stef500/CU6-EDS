@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     762,
+     766,
+     774,
+     780
+    ],
+    "bacterie": "Staphylococcus aureus",
+    "site_primaire": "infection cutanée",
+    "justification": "Le diagnostic retenu est une infection cutanée à Staphylococcus aureus compliquée d'une bactériémie à MSSA, probablement d'origine cutanée en regard de la plaie post chute du mollet droit."
+   }
+  ]
+ }
+}

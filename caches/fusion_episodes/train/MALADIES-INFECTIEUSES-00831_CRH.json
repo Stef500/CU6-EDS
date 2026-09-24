@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1278,
+     1280,
+     1283,
+     1288,
+     1289
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "pneumonie",
+    "justification": "surinfection bactérienne à Streptococcus pneumoniae avec bactériémie non compliquée d'origine pulmonaire"
+   }
+  ]
+ }
+}

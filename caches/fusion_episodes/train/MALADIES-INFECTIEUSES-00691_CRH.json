@@ -1,0 +1,15 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     574
+    ],
+    "bacterie": "Haemophilus Inlfluenzae",
+    "site_primaire": null,
+    "justification": "Hémoculture: Haemophilus Inlfluenzae."
+   }
+  ]
+ }
+}

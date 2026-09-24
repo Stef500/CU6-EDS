@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1908,
+     1914,
+     1918,
+     1922
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "pneumopathie aiguë communautaire",
+    "justification": "Patiente de 83 ans diabétique de type 2, présentant une pneumopathie aiguë communautaire oxygéno-requérante à Pneumocoque avec bactériémie associée."
+   }
+  ]
+ }
+}

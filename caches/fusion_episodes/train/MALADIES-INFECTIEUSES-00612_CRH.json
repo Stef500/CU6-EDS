@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1317,
+     1326,
+     1328,
+     1334,
+     1337
+    ],
+    "bacterie": "Escherichia coli",
+    "site_primaire": "Pneumopathie d'inhalation",
+    "justification": "Hémocultures positives à Escherichia coli BLSE, en l'absence d'autre porte d'entrée documentée."
+   }
+  ]
+ }
+}

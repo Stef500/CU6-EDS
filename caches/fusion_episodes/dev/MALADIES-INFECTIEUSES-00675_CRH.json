@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     704,
+     709,
+     711,
+     716,
+     719
+    ],
+    "bacterie": "Escherichia coli",
+    "site_primaire": "urinaire",
+    "justification": "Même bactérie (Escherichia coli) et même site primaire (urinaire) décrits pendant la même hospitalisation."
+   }
+  ]
+ }
+}

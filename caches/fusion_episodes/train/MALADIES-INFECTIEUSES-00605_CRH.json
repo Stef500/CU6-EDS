@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     821,
+     826,
+     830
+    ],
+    "bacterie": "Streptococcus pyogenes",
+    "site_primaire": "Dermo-hypodermite",
+    "justification": "Hémocultures du 30/09 positives à Streptococcus pyogenes"
+   }
+  ]
+ }
+}

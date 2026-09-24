@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1172,
+     1178,
+     1184,
+     1186,
+     1190
+    ],
+    "bacterie": "Haemophilus influenzae",
+    "site_primaire": "surinfection",
+    "justification": "Hémocultures positives à Haemophilus influenzae avec beta-lactamase le 10/10, stériles le 11/10, ECBC positif à H.influenzae 10^6 CFU /mL même antibiogramme"
+   }
+  ]
+ }
+}

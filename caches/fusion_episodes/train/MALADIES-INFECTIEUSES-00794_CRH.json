@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1042,
+     1046,
+     1053
+    ],
+    "bacterie": "S.pneumoniae",
+    "site_primaire": null,
+    "justification": "Les hémocultures du 24, 25, 26 /11 reviennent positives à S.pneumoniae sauvage."
+   }
+  ]
+ }
+}

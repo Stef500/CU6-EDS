@@ -1,0 +1,45 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1587
+    ],
+    "bacterie": "SAMS",
+    "site_primaire": "sur PAC",
+    "justification": "Bactériémie à SAMS sur PAC posé le 9/04, retiré le 23/04, remplacé par un Piccline le 17/06"
+   },
+   {
+    "mentions": [
+     1585,
+     1590,
+     1592,
+     1604,
+     1606,
+     1619
+    ],
+    "bacterie": "SAMS",
+    "site_primaire": "Porte d'entrée : Piccline",
+    "justification": "Aplasie fébrile sur bactériémie à SAMS, initiée d'un PICC-line, compliquée d'une thrombophlébite septique."
+   },
+   {
+    "mentions": [
+     1599,
+     1629
+    ],
+    "bacterie": "Escherichia hermanii",
+    "site_primaire": "sur Piccline",
+    "justification": "Par ailleurs, hémocultures sur Piccline initialement également positives à Escherichia hermanii, E.faecalis non traitées car non présents dans les hémocultures périphériques et Piccline retiré."
+   },
+   {
+    "mentions": [
+     1608
+    ],
+    "bacterie": "S. epidermidis",
+    "site_primaire": null,
+    "justification": "1 seule hémoculture positive à S. epidermidis 12/08, stérile ensuite."
+   }
+  ]
+ }
+}

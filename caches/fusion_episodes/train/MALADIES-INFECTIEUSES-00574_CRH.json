@@ -1,0 +1,21 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1224,
+     1231,
+     1234,
+     1238,
+     1251,
+     1240,
+     1241
+    ],
+    "bacterie": "Staphylococcus aureus",
+    "site_primaire": "escarre sacrée infectée",
+    "justification": "Choc septique sur septicémie à Staphylococcus aureus méticillino-sensible sur porte d'entrée cutanée à type d'escarre sacrée chronique surinfectée chez un patient de 85 ans polypathologique."
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     2201,
+     2203,
+     2217,
+     2222,
+     2225,
+     2228,
+     2232,
+     2241,
+     2246,
+     2247,
+     2253,
+     2257,
+     2262
+    ],
+    "bacterie": "Staphylococcus aureus",
+    "site_primaire": "angiocholite",
+    "justification": "Patient présentant une septicémie à SARM survenant sur une angiocholite sur drain biliaire externe, et responsable d'une infection de PAC par voie hématogène."
+   }
+  ]
+ }
+}

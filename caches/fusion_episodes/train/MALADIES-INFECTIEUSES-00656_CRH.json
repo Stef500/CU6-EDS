@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     793,
+     794,
+     800
+    ],
+    "bacterie": "E. coli",
+    "site_primaire": "pyélonéphrite aiguë",
+    "justification": "E. coli ; hémocultures ; hémocultures centrales et périphériques ; bactériémie ; pyélonéphrite aiguë."
+   }
+  ]
+ }
+}

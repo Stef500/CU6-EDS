@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1005,
+     1007,
+     1012
+    ],
+    "bacterie": "Streptococcus pyogenes",
+    "site_primaire": "Erysipèle",
+    "justification": "Streptococcus pyogenes avec Hémocultures périphériques, bactériémie, Erysipèle/MIG, Dermohypodermite infectieuse non nécrosante du membre inférieur gauche."
+   }
+  ]
+ }
+}

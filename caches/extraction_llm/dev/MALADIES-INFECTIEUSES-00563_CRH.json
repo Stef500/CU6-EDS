@@ -1,0 +1,13 @@
+{
+  "model": "gpt-5",
+  "reponse": {
+    "triplets": [
+      {
+        "bacteriemie": "Bactériémie à Streptococcus pneumoniae",
+        "bacterie": "Streptococcus pneumoniae",
+        "site_primaire": "à point de départ pulmonaire",
+        "evidence": "Bactériémie à Streptococcus pneumoniae sur 2 séries d'hémocultures, à point de départ pulmonaire."
+      }
+    ]
+  }
+}

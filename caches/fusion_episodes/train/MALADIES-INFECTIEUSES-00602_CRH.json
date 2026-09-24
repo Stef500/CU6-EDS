@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1118,
+     1121,
+     1123,
+     1133,
+     1138
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "pneumopathie franche lobaire aiguë",
+    "justification": "Pneumopathie bactériémiante documentée à Streptococcus pneumoniae ; Hémocultures du 28/09/2025 : positives à Streptococcus pneumoniae sensible à l'amoxicilline ; Hémocultures du 29/09/2025 : positives à Streptococcus pneumoniae sensible à l'amoxicilline ; pneumopathie franche lobaire aiguë."
+   }
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1485,
+     1496
+    ],
+    "bacterie": "Escherichia coli",
+    "site_primaire": "Infection urinaire masculine",
+    "justification": "Hémocultures (08/09) : 1 flacon sur 4 positif à Escherichia coli producteur de pénicillinase de haut niveau (résistant AMOXICILLINE, AUGMENTIN, TAZOCILLINE, sensible CEPHALOSPORINES, sensible AMIKACINE, résistant FLUOROQUINOLONES, sensible COTRIMOXAZOLE) ; négativation des hémocultures le 09/09"
+   },
+   {
+    "mentions": [
+     1492,
+     1494
+    ],
+    "bacterie": "Staphylocoques blancs",
+    "site_primaire": null,
+    "justification": "A noter que 2 hémocultures/4 d'entrée sont revenues positives à 2 Staphylocoques blancs différents, considérés comme une contamination plutôt qu'une vraie bactériémie, et dont il n'a pas été tenu compte pour le choix de l'antibiothérapie."
+   }
+  ]
+ }
+}

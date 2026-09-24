@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1423,
+     1409,
+     1417
+    ],
+    "bacterie": "Klebsiella pneumoniae",
+    "site_primaire": "pneumopathie d'inhalation",
+    "justification": "Profil compatible avec bactériémie d'origine pulmonaire sur pneumopathie d'inhalation."
+   }
+  ]
+ }
+}

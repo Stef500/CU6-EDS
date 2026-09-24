@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     957,
+     958,
+     961
+    ],
+    "bacterie": "Streptococcus dysgalactiae",
+    "site_primaire": "Érysipèle",
+    "justification": "Érysipèle du membre inférieur droit avec bactériémie associée à Streptococcus dysgalactiae"
+   }
+  ]
+ }
+}

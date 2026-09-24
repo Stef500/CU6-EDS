@@ -1,0 +1,20 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1154,
+     1165,
+     1162,
+     1166,
+     1170,
+     1172
+    ],
+    "bacterie": "Escherichia coli",
+    "site_primaire": "pyélonéphrite aiguë",
+    "justification": "Sepsis sur une pyélonéphrite aiguë droite à risque de complications, avec bactériémie à E. coli BLSE à point de départ urinaire."
+   }
+  ]
+ }
+}

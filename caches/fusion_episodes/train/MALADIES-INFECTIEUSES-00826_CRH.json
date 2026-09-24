@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1306,
+     1291,
+     1299,
+     1303
+    ],
+    "bacterie": "Escherichia coli",
+    "site_primaire": "pneumopathie d'inhalation",
+    "justification": "→ Bactériémie compliquée à Escherichia coli, en lien avec la pneumopathie d'inhalation (origine pulmonaire/digestive probable dans un contexte de vomissements massifs)."
+   }
+  ]
+ }
+}

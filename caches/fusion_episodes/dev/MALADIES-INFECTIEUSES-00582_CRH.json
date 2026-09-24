@@ -1,0 +1,20 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1336,
+     1345,
+     1349,
+     1359,
+     1365,
+     1366
+    ],
+    "bacterie": "Staphylococcus aureus",
+    "site_primaire": "plaie traumatique infectée de l'orteil droit",
+    "justification": "Sepsis sur une septicémie à Staphylococcus aureus méticillino-sensible à porte d'entrée cutanée sur une plaie infectée de l'orteil droit."
+   }
+  ]
+ }
+}

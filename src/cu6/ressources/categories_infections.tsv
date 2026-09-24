@@ -1,0 +1,466 @@
+DAI	dispositif
+FAV	dispositif
+Fournier	peau-parties-molles
+KT	dispositif
+KTA	dispositif
+KTC	dispositif
+KTa	dispositif
+KTc	dispositif
+PAC	dispositif
+PNA	urinaire
+abcès	autre
+abcès ORL	orl-stomato
+abcès abdominal	digestif
+abcès articulaire	osteo-articulaire
+abcès au muscle	peau-parties-molles
+abcès au niveau ORL	orl-stomato
+abcès au niveau abdominal	digestif
+abcès au niveau articulaire	osteo-articulaire
+abcès au niveau biliaire	digestif
+abcès au niveau colique	digestif
+abcès au niveau cutané	peau-parties-molles
+abcès au niveau cérébral	neuro-meninge
+abcès au niveau de l'abdomen	digestif
+abcès au niveau de la chambre implantable	dispositif
+abcès au niveau de la loge de la chambre implantable	dispositif
+abcès au niveau de la loge du PAC	dispositif
+abcès au niveau de la peau	peau-parties-molles
+abcès au niveau de la plèvre	respiratoire
+abcès au niveau dentaire	orl-stomato
+abcès au niveau digestif	digestif
+abcès au niveau du DAI	dispositif
+abcès au niveau du KT	dispositif
+abcès au niveau du KTA	dispositif
+abcès au niveau du KTC	dispositif
+abcès au niveau du KTa	dispositif
+abcès au niveau du KTc	dispositif
+abcès au niveau du PAC	dispositif
+abcès au niveau du SNC	neuro-meninge
+abcès au niveau du cathéter	dispositif
+abcès au niveau du cathéter central	dispositif
+abcès au niveau du mid-line	dispositif
+abcès au niveau du muscle	peau-parties-molles
+abcès au niveau du pancréas	digestif
+abcès au niveau du picc-line	dispositif
+abcès au niveau du poumon	respiratoire
+abcès au niveau du système nerveux central	neuro-meninge
+abcès au niveau hépatique	digestif
+abcès au niveau intra-abdominal	digestif
+abcès au niveau méningé	neuro-meninge
+abcès au niveau osseux	osteo-articulaire
+abcès au niveau pancréatique	digestif
+abcès au niveau pleural	respiratoire
+abcès au niveau prostatique	genital
+abcès au niveau pulmonaire	respiratoire
+abcès au niveau rénal	urinaire
+abcès au niveau stomato	orl-stomato
+abcès au niveau stomatologique	orl-stomato
+abcès au niveau urinaire	urinaire
+abcès biliaire	digestif
+abcès colique	digestif
+abcès cutané	peau-parties-molles
+abcès cérébral	neuro-meninge
+abcès d'origine biliaire	digestif
+abcès d'un membre	peau-parties-molles
+abcès de l'abdomen	digestif
+abcès de l'estomac	digestif
+abcès de l'intestin	digestif
+abcès de l'os	osteo-articulaire
+abcès de l'œsophage	digestif
+abcès de la chambre implantable	dispositif
+abcès de la loge de la chambre implantable	dispositif
+abcès de la loge du PAC	dispositif
+abcès de la peau	peau-parties-molles
+abcès de la plèvre	respiratoire
+abcès de la vésicule biliaire	digestif
+abcès de paroi	peau-parties-molles
+abcès de septum	peau-parties-molles
+abcès dentaire	orl-stomato
+abcès des parties molles	peau-parties-molles
+abcès diverticulaire	digestif
+abcès du DAI	dispositif
+abcès du KT	dispositif
+abcès du KTA	dispositif
+abcès du KTC	dispositif
+abcès du KTa	dispositif
+abcès du KTc	dispositif
+abcès du PAC	dispositif
+abcès du SNC	neuro-meninge
+abcès du cathéter	dispositif
+abcès du cathéter central	dispositif
+abcès du colon	digestif
+abcès du duodénum	digestif
+abcès du membre	peau-parties-molles
+abcès du mid-line	dispositif
+abcès du midline	dispositif
+abcès du muscle	peau-parties-molles
+abcès du pancréas	digestif
+abcès du picc-line	dispositif
+abcès du piccline	dispositif
+abcès du poumon	respiratoire
+abcès du psoas	peau-parties-molles
+abcès du septum	peau-parties-molles
+abcès du système nerveux central	neuro-meninge
+abcès duodénal	digestif
+abcès gastrique	digestif
+abcès hépatique	digestif
+abcès intestinal	digestif
+abcès intra hépatique	digestif
+abcès intra péritonéal	digestif
+abcès intra-abdominal	digestif
+abcès intra-hépatique	digestif
+abcès intra-péritonéal	digestif
+abcès musculaire	peau-parties-molles
+abcès méningé	neuro-meninge
+abcès osseux	osteo-articulaire
+abcès pancréatique	digestif
+abcès pleural	respiratoire
+abcès prostatique	genital
+abcès pulmonaire	respiratoire
+abcès péritonéal	digestif
+abcès rénal	urinaire
+abcès rétro-pharyngé	orl-stomato
+abcès rétropharyngé	orl-stomato
+abcès stomato	orl-stomato
+abcès stomatologique	orl-stomato
+abcès urinaire	urinaire
+adénite mésentérique	digestif
+adénophlegmon	peau-parties-molles
+angine	orl-stomato
+angiocholite	digestif
+anthrax	systemique
+appendagite	digestif
+appendicite	digestif
+arthrite	osteo-articulaire
+arthrite septique	osteo-articulaire
+atteinte ORL	orl-stomato
+atteinte abdominale	digestif
+atteinte articulaire	osteo-articulaire
+atteinte biliaire	digestif
+atteinte colique	digestif
+atteinte cutanée	peau-parties-molles
+atteinte cérébrale	neuro-meninge
+atteinte de la peau	peau-parties-molles
+atteinte de la plèvre	respiratoire
+atteinte dentaire	orl-stomato
+atteinte digestive	digestif
+atteinte du SNC	neuro-meninge
+atteinte du poumon	respiratoire
+atteinte du système nerveux central	neuro-meninge
+atteinte hépatique	digestif
+atteinte intra-abdominale	digestif
+atteinte méningée	neuro-meninge
+atteinte osseuse	osteo-articulaire
+atteinte pancréatique	digestif
+atteinte pleurale	respiratoire
+atteinte prostatique	genital
+atteinte pulmonaire	respiratoire
+atteinte rénale	urinaire
+atteinte stomato	orl-stomato
+atteinte stomatologique	orl-stomato
+atteinte urinaire	urinaire
+blépharite	orl-stomato
+blépharo conjonctivite	orl-stomato
+blépharo-conjonctivite	orl-stomato
+blépharoconjonctivite	orl-stomato
+botulisme	digestif
+bronchite	respiratoire
+brucellose	systemique
+cathéter	dispositif
+cathéter central	dispositif
+cellulite	peau-parties-molles
+chalazion	orl-stomato
+chambre implantable	dispositif
+chancre	peau-parties-molles
+choléra	digestif
+colite	digestif
+colite pseudo-membraneuse	digestif
+conjonctivite	orl-stomato
+coqueluche	respiratoire
+cystite	urinaire
+dacryocystite	orl-stomato
+dermatite infectieuse	peau-parties-molles
+dermatose impétiginisée	peau-parties-molles
+dermo-hypodermite	peau-parties-molles
+dermo-hypodermite bactérienne	peau-parties-molles
+dermo-hypodermite infectieuse	peau-parties-molles
+dermohypodermite	peau-parties-molles
+diagnostic EI	cardiaque
+diagnostic d'EI	cardiaque
+diagnostic d'une EI	cardiaque
+diarrhée aigue	digestif
+diphtérie	respiratoire
+diverticulite	digestif
+ecthyma	peau-parties-molles
+encéphalite	neuro-meninge
+endocardite	cardiaque
+exacerbation de BPCO	respiratoire
+exacerbation de bronchite chronique	respiratoire
+fasciite	peau-parties-molles
+fièvre q	systemique
+fièvre typhoïde	digestif
+folliculite	peau-parties-molles
+furonculose	peau-parties-molles
+gangrène de fournier	peau-parties-molles
+gangrène gazeuse	peau-parties-molles
+gonococcie	genital
+gonococcémie	systemique
+hépatite	digestif
+impétigo	peau-parties-molles
+infection ORL	orl-stomato
+infection PAC	dispositif
+infection abdominale	digestif
+infection articulaire	osteo-articulaire
+infection ascite	digestif
+infection bactérienne ... de l'œil	oculaire
+infection biliaire	digestif
+infection bronchique	respiratoire
+infection broncho-pulmonaire	respiratoire
+infection cutanée	peau-parties-molles
+infection cérébrale	neuro-meninge
+infection d'ulcère	peau-parties-molles
+infection de DAI	dispositif
+infection de FAV	dispositif
+infection de KT	dispositif
+infection de KTA	dispositif
+infection de KTC	dispositif
+infection de KTa	dispositif
+infection de KTc	dispositif
+infection de PAC	dispositif
+infection de cathéter	dispositif
+infection de cathéter central	dispositif
+infection de chambre implantable	dispositif
+infection de l'ascite	digestif
+infection de la plèvre	respiratoire
+infection de la prostate	genital
+infection de liquide pleural	respiratoire
+infection de mid-line	dispositif
+infection de midline	dispositif
+infection de picc-line	dispositif
+infection de piccline	dispositif
+infection de plaie	peau-parties-molles
+infection de prothèse	autre
+infection de séreuse	autre
+infection dentaire	orl-stomato
+infection des bronches	respiratoire
+infection des parties molles	peau-parties-molles
+infection des tissus mous	peau-parties-molles
+infection digestive	digestif
+infection discale	osteo-articulaire
+infection disco-vertébrale	osteo-articulaire
+infection du DAI	dispositif
+infection du KT	dispositif
+infection du KTA	dispositif
+infection du KTC	dispositif
+infection du KTa	dispositif
+infection du KTc	dispositif
+infection du PAC	dispositif
+infection du SNC	neuro-meninge
+infection du cathéter	dispositif
+infection du cathéter central	dispositif
+infection du liquide d'ascite	digestif
+infection du liquide pleural	respiratoire
+infection du mid-line	dispositif
+infection du midline	dispositif
+infection du picc-line	dispositif
+infection du piccline	dispositif
+infection du pied diabétique	peau-parties-molles
+infection du post-partum	obstetrical-neonatal
+infection du système nerveux central	neuro-meninge
+infection gynécologique	genital
+infection génitale	genital
+infection hépatique	digestif
+infection intra-abdominale	digestif
+infection intra-articulaire	osteo-articulaire
+infection intra-cérébrale	neuro-meninge
+infection intra-partum	obstetrical-neonatal
+infection liquide d'ascite	digestif
+infection liée au DAI	dispositif
+infection liée au KT	dispositif
+infection liée au KTa	dispositif
+infection liée au KTc	dispositif
+infection liée au PAC	dispositif
+infection liée au cathéter	dispositif
+infection liée au cathéter central	dispositif
+infection liée au mid-line	dispositif
+infection liée au midline	dispositif
+infection liée au picc-line	dispositif
+infection liée au piccline	dispositif
+infection materno foetale	obstetrical-neonatal
+infection materno-foetale	obstetrical-neonatal
+infection musculaire	peau-parties-molles
+infection méningée	neuro-meninge
+infection neuro-méningée	neuro-meninge
+infection neurologique	neuro-meninge
+infection neuroméningée	neuro-meninge
+infection néonatale	obstetrical-neonatal
+infection obstétricale	obstetrical-neonatal
+infection oculaire	oculaire
+infection odontostomatologique	orl-stomato
+infection ophtalmique	oculaire
+infection ophtalmologique	oculaire
+infection osseuse	osteo-articulaire
+infection pancréatique	digestif
+infection parodontologique	orl-stomato
+infection pelvienne	digestif
+infection pleurale	respiratoire
+infection post-partum	obstetrical-neonatal
+infection prostatique	genital
+infection pulmonaire	respiratoire
+infection respiratoire	respiratoire
+infection rénale	urinaire
+infection stomatologique	orl-stomato
+infection sur DAI	dispositif
+infection sur KTA	dispositif
+infection sur KTC	dispositif
+infection sur KTa	dispositif
+infection sur KTc	dispositif
+infection sur PAC	dispositif
+infection sur cathéter	dispositif
+infection sur cathéter central	dispositif
+infection sur chambre implantable	dispositif
+infection sur mid-line	dispositif
+infection sur midline	dispositif
+infection sur picc-line	dispositif
+infection sur piccline	dispositif
+infection sur prothèse	dispositif
+infection séreuse	autre
+infection urinaire	urinaire
+infection urinaire haute	urinaire
+infection vaginale	genital
+infection à spirochète	autre
+kératite	oculaire
+kérato conjonctivite	oculaire
+kérato-conjonctivite	oculaire
+kératoconjonctivite	oculaire
+laryngite	respiratoire
+laryngo-trachéo-bronchite	respiratoire
+leptospirose	systemique
+lyme	systemique
+légionellose	respiratoire
+meibomiite	oculaire
+mid-line	dispositif
+midline	dispositif
+myosite infectieuse	osteo-articulaire
+méningite	neuro-meninge
+méningo-encéphalite	neuro-meninge
+méningo-radiculite	neuro-meninge
+nocardiose	systemique
+néphrite	urinaire
+ostéite	osteo-articulaire
+ostéo-arthrite	osteo-articulaire
+ostéoarthrite	osteo-articulaire
+ostéomyélite	osteo-articulaire
+otite	orl-stomato
+panaris	peau-parties-molles
+parodontite	orl-stomato
+parotidite	orl-stomato
+pasteurellose	systemique
+peste	systemique
+pharyngite	respiratoire
+phlegmon	peau-parties-molles
+phlegmon amygdalien	orl-stomato
+phlegmon péri-amygdalien	orl-stomato
+pian	peau-parties-molles
+picc-line	dispositif
+piccline	dispositif
+plaie surinfectée	peau-parties-molles
+pleuro-pneumonie	respiratoire
+pleuro-pneumopathie	respiratoire
+pleuropneumonie	respiratoire
+pleuropneumopathie	respiratoire
+pleurésie	respiratoire
+pneumonie	respiratoire
+pneumonie d'inhalation	respiratoire
+pneumopathie	respiratoire
+pneumopathie d'inhalation	respiratoire
+possible EI	cardiaque
+probable EI	cardiaque
+prostatite	genital
+purpura fulminans	systemique
+pustulose	peau-parties-molles
+pyothorax	respiratoire
+pyélonéphrite	urinaire
+péricardite	cardiaque
+péricoronarite	orl-stomato
+péritonite	digestif
+radiculite	neuro-meninge
+rickettsiose	systemique
+salpingite	genital
+scarlatine	systemique
+sclérite	oculaire
+sigmoïdite	digestif
+sinusite	orl-stomato
+spondylodiscite	osteo-articulaire
+staphylococcie maligne	systemique
+suppuration bronchique	respiratoire
+sur DAI	dispositif
+sur FAV	dispositif
+sur KT	dispositif
+sur KTA	dispositif
+sur KTC	dispositif
+sur KTa	dispositif
+sur KTc	dispositif
+sur PAC	dispositif
+sur cathéter	dispositif
+sur cathéter central	dispositif
+sur chambre implantable	dispositif
+sur mid-line	dispositif
+sur midline	dispositif
+sur picc-line	dispositif
+sur piccline	dispositif
+surinfection d'ulcère	peau-parties-molles
+surinfection de BPCO	respiratoire
+surinfection de bronchite chronique	respiratoire
+sycosis staphylococcique	peau-parties-molles
+syndrome de Lemierre	vasculaire
+syphilis	genital
+sérite infectieuse	systemique
+tarsite	osteo-articulaire
+thrombophlébite bactériémiante	vasculaire
+thrombophlébite infectieuse	vasculaire
+thrombophlébite septique	vasculaire
+thrombose septique	vasculaire
+thrombose septique au niveau du DAI	dispositif
+thrombose septique au niveau du KT	dispositif
+thrombose septique au niveau du PAC	dispositif
+thrombose septique au niveau du cathéter	dispositif
+thrombose septique au niveau du mid-line	dispositif
+thrombose septique au niveau du midline	dispositif
+thrombose septique au niveau du picc-line	dispositif
+thrombose septique au niveau du piccline	dispositif
+thrombose septique de chambre implantable	dispositif
+thrombose septique du KT	dispositif
+thrombose septique du PAC	dispositif
+thrombose septique du cathéter	dispositif
+thrombose septique du picc-line	dispositif
+thrombose septique du piccline	dispositif
+thrombose septique liée à la chambre implantable	dispositif
+thrombose septique sur DAI	dispositif
+thrombose septique sur KT	dispositif
+thrombose septique sur PAC	dispositif
+thrombose septique sur cathéter	dispositif
+thrombose septique sur mid-line	dispositif
+thrombose septique sur midline	dispositif
+thrombose septique sur picc-line	dispositif
+thrombose septique sur piccline	dispositif
+toxi-infection	digestif
+toxi-infection alimentaire	digestif
+trachomateuse	respiratoire
+trachomateux	respiratoire
+trachome	oculaire
+trachéo-bronchite	respiratoire
+translocation digestive	digestif
+tularémie	systemique
+tétanos	systemique
+ulcère infecté	peau-parties-molles
+ulcère surinfecté	peau-parties-molles
+ulcère … surinfecté	peau-parties-molles
+une EI	cardiaque
+urétrite	genital
+uvéite	oculaire
+vaginite	genital
+épidurite	neuro-meninge
+épiglottite	orl-stomato
+érysipèle	peau-parties-molles
+érythrasma	peau-parties-molles

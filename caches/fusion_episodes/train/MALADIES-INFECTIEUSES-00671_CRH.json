@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1289,
+     1292
+    ],
+    "bacterie": "Escherichia coli",
+    "site_primaire": "ECBU",
+    "justification": "ECBU (01/09) : leucocyturie 210/mm3, uroculture positive à 10⁵ E. coli (même antibiogramme que dans les hémocultures)"
+   }
+  ]
+ }
+}

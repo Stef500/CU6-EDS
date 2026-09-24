@@ -1,0 +1,21 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1833,
+     1838,
+     1845,
+     1847,
+     1849,
+     1855,
+     1859
+    ],
+    "bacterie": "Staphylococcus aureus",
+    "site_primaire": "plaie du deuxième orteil",
+    "justification": "La porte d'entrée retrouvée de cette bactériémie est une plaie du deuxième orteil, avec doute sur un contact osseux."
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1500,
+     1498,
+     1505,
+     1509
+    ],
+    "bacterie": "Salmonella Enteritidis",
+    "site_primaire": "infection digestive",
+    "justification": "Hémocultures d'entrée (22/10) : 1 flacon/2 positif à Salmonella enterica ; Coproculture (22/10): positive à Salmonella enterica serovar Enteritidis ; infection digestive à Salmonella Enteritidis, avec septicémie associée, dans le cadre d'une toxi-infection alimentaire collective."
+   }
+  ]
+ }
+}

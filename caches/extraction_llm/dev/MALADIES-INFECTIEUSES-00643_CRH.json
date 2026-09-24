@@ -1,0 +1,13 @@
+{
+  "model": "gpt-5",
+  "reponse": {
+    "triplets": [
+      {
+        "bacteriemie": "bactériémie non compliquée",
+        "bacterie": "Streptococcus anginosus",
+        "site_primaire": "Pneumopathie d'inhalation basale droite",
+        "evidence": "Pneumopathie d'inhalation basale droite compliquée d'une bactériémie non compliquée à Streptococcus anginosus et d'une insuffisance respiratoire aiguë hypoxique, sur troubles de déglutition débutants"
+      }
+    ]
+  }
+}

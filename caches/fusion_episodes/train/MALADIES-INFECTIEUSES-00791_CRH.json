@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     758,
+     764
+    ],
+    "bacterie": "Streptococcus pyogenes",
+    "site_primaire": "DHBNN",
+    "justification": "DHBNN compliquée d'une bactériémie à Streptococcus pyogenes."
+   }
+  ]
+ }
+}

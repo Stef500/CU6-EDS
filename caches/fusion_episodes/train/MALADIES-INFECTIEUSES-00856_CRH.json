@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1226,
+     1221,
+     1203,
+     1207,
+     1209
+    ],
+    "bacterie": "Streptococcus pyogenes",
+    "site_primaire": "point de départ cutané jambe gauche",
+    "justification": "Bactériémie non compliquée, point de départ cutané jambe gauche."
+   }
+  ]
+ }
+}

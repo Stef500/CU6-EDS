@@ -1,0 +1,23 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1066
+    ],
+    "bacterie": "P.mirabilis",
+    "site_primaire": null,
+    "justification": "Hémocultures du 24/11 reviennent positives à P.mirabilis"
+   },
+   {
+    "mentions": [
+     1056
+    ],
+    "bacterie": "SERM",
+    "site_primaire": "prostatiques",
+    "justification": "Bactériémie à SERM récidivante à très probable point de départ des abcès prostatiques"
+   }
+  ]
+ }
+}

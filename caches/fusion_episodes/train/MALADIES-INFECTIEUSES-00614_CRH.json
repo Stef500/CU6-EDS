@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     968,
+     976,
+     978,
+     987
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "Pneumopathie d'inhalation",
+    "justification": "Pneumopathie d'inhalation basale droite compliquée d'une bactériémie non compliquée à Streptococcus pneumoniae."
+   }
+  ]
+ }
+}

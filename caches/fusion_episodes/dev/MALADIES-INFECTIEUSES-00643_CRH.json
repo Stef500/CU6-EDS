@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1271,
+     1282,
+     1289,
+     1293,
+     1298
+    ],
+    "bacterie": "Streptococcus anginosus",
+    "site_primaire": "Pneumopathie d'inhalation",
+    "justification": "Hémocultures; bactériémie; Streptococcus anginosus; Pneumopathie d'inhalation; basale droite; pneumonie."
+   }
+  ]
+ }
+}

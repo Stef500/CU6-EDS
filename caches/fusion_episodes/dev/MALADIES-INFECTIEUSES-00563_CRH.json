@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1289,
+     1298,
+     1301,
+     1305
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "pneumopathie lobaire inférieure droite",
+    "justification": "Bactériémie à Streptococcus pneumoniae sur 2 séries d'hémocultures, à point de départ pulmonaire."
+   }
+  ]
+ }
+}

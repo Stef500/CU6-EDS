@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     755,
+     757
+    ],
+    "bacterie": "S.pneumoniae",
+    "site_primaire": null,
+    "justification": "Hémocultures réalisées à l'EHPAD qui retrouvent S.pneumoniae sauvage (½)."
+   }
+  ]
+ }
+}

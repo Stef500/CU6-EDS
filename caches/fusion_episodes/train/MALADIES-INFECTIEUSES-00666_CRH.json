@@ -1,0 +1,15 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     703
+    ],
+    "bacterie": "Staphylococcus epidermidis",
+    "site_primaire": "CIP",
+    "justification": "Les hémocultures centrales et périphériques reviennent positives à Staphylococcus epidermidis sauvage (méti-S) (4/4)."
+   }
+  ]
+ }
+}

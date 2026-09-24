@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1089,
+     1097
+    ],
+    "bacterie": "Corynebacterium macginleyi",
+    "site_primaire": "cutanée",
+    "justification": "Hémocultures d'entrée : 1 flacon/4 positif à bacille Gram positif, identifié Corynebacterium macginleyi, considéré comme une contamination cutanée"
+   }
+  ]
+ }
+}

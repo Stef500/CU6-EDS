@@ -1,0 +1,13 @@
+{
+  "model": "gpt-5",
+  "reponse": {
+    "triplets": [
+      {
+        "bacteriemie": "bactériémie",
+        "bacterie": "Streptococcus pneumoniae",
+        "site_primaire": "d'origine respiratoire",
+        "evidence": "bactériémie à Streptococcus pneumoniae d'origine respiratoire."
+      }
+    ]
+  }
+}

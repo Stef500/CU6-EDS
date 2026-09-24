@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1360,
+     1367,
+     1368,
+     1373,
+     1382
+    ],
+    "bacterie": "Staphylococcus capitis",
+    "site_primaire": "Veinite",
+    "justification": "hémocultures, Culture de VVP, culture de cathéter, Staphylococcus capitis, Veinite, VVP, bactériémie associée."
+   }
+  ]
+ }
+}

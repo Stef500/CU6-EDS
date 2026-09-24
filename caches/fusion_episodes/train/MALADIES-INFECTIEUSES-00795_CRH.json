@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     800,
+     803
+    ],
+    "bacterie": "E. coli",
+    "site_primaire": "périphériques",
+    "justification": "Hémocultures périphériques positives à E. coli sauvage"
+   }
+  ]
+ }
+}

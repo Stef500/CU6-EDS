@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1435,
+     1441,
+     1451,
+     1448,
+     1457
+    ],
+    "bacterie": "Escherichia coli",
+    "site_primaire": "point de départ urinaire",
+    "justification": "Hémocultures positives à E. coli, bactériémie non compliquée, point de départ urinaire documenté."
+   }
+  ]
+ }
+}

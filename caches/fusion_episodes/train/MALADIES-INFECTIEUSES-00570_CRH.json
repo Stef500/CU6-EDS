@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1424,
+     1430,
+     1434,
+     1439,
+     1443
+    ],
+    "bacterie": "Klebsiella pneumoniae",
+    "site_primaire": "point de départ pulmonaire",
+    "justification": "COVID-19 respiratoire avec pneumopathie virale bilatérale et surinfection bactérienne à Klebsiella pneumoniae avec bactériémie non compliquée à point de départ pulmonaire."
+   }
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     809,
+     813,
+     817
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "Pneumonie communautaire",
+    "justification": "Pneumonie communautaire lobaire inférieure droite compliquée d'une bactériémie non compliquée à Streptococcus pneumoniae, sur terrain diabétique."
+   }
+  ]
+ }
+}

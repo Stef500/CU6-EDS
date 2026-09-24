@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1190,
+     1196,
+     1203
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "point de départ pulmonaire",
+    "justification": "bactériémie à Streptococcus pneumoniae à point de départ pulmonaire."
+   }
+  ]
+ }
+}

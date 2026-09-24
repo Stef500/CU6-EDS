@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     700,
+     702
+    ],
+    "bacterie": "S. aureus",
+    "site_primaire": "pulmonaire",
+    "justification": "hémocultures, bactériémie, S. aureus, pulmonaire"
+   }
+  ]
+ }
+}

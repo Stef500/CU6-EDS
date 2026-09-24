@@ -1,0 +1,21 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1485,
+     1487,
+     1489,
+     1468,
+     1493,
+     1477,
+     1496
+    ],
+    "bacterie": "Citrobacter freundii",
+    "site_primaire": "prostatite",
+    "justification": "Patient présentant une prostatite aiguë à Citrobacter freundii, bactériémiante, avec une arthrite septique de genou droit natif d'origine hématogène."
+   }
+  ]
+ }
+}

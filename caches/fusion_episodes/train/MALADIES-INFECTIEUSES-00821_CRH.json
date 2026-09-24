@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1289,
+     1292,
+     1280,
+     1285
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "lobaire inférieure droite",
+    "justification": "Infection respiratoire à SARS-CoV-2 avec surinfection bactérienne lobaire droite et bactériémie à Streptococcus pneumoniae, choc septique initial"
+   }
+  ]
+ }
+}

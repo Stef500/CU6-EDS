@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     821,
+     819,
+     816,
+     815
+    ],
+    "bacterie": "SAMS",
+    "site_primaire": "porte d'entrée cutanée",
+    "justification": "Bactériémie soutenue à SAMS, à porte d'entrée cutanée, sans endocardite associée."
+   }
+  ]
+ }
+}

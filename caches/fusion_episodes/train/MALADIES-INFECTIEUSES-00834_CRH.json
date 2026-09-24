@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1202,
+     1185,
+     1189,
+     1193
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "pulmonaire",
+    "justification": "Hémocultures positives à Streptococcus pneumoniae, point de départ pulmonaire documenté."
+   }
+  ]
+ }
+}

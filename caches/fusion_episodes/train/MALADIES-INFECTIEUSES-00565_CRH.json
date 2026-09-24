@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     730,
+     733
+    ],
+    "bacterie": "E.coli",
+    "site_primaire": "infection urinaire masculine",
+    "justification": "Patient de 84 ans pris en charge en maladies infectieuses pour une infection urinaire masculine fébrile à E.coli sauvage avec bactériémie associée."
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     660,
+     668
+    ],
+    "bacterie": "E. coli",
+    "site_primaire": "pyélonéphrite aiguë",
+    "justification": "Patient de 42 ans, hospitalisé en maladies infectieuses du 01 au 08/12 pour une pyélonéphrite aiguë droite à E. coli sauvage bactériémiante."
+   }
+  ]
+ }
+}

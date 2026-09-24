@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     644,
+     643
+    ],
+    "bacterie": "S.aureus",
+    "site_primaire": null,
+    "justification": "Hémoculture du 24/11 ; 25/11 positive à S.aureus meti-S ; bactériémie à SAMS."
+   }
+  ]
+ }
+}

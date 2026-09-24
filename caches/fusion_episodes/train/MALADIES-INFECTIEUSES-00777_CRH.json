@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1047,
+     1050,
+     1052,
+     1057
+    ],
+    "bacterie": "Escherichia coli",
+    "site_primaire": "Infection urinaire",
+    "justification": "Escherichia coli, Infection urinaire, Hémocultures, hémocultures, bactériémie."
+   }
+  ]
+ }
+}

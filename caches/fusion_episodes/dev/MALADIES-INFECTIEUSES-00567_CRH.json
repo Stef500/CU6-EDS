@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1336,
+     1342,
+     1348,
+     1347,
+     1353
+    ],
+    "bacterie": "Escherichia coli",
+    "site_primaire": "pyélonéphrite aiguë",
+    "justification": "ECBU et hémocultures concordants pour Escherichia coli producteur de pénicillinase à bas niveau avec bactériémie documentée sur 2 séries."
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     800,
+     804
+    ],
+    "bacterie": "S.pneumoniae",
+    "site_primaire": "pan sinusite",
+    "justification": "Hémocultures du 24/11 positives 2/2 à S.pneumoniae (sauvage); pan sinusite."
+   }
+  ]
+ }
+}

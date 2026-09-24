@@ -1,0 +1,20 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1423,
+     1431,
+     1437,
+     1439,
+     1442,
+     1448
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "foyer pulmonaire",
+    "justification": "Bactériémie à Streptococcus pneumoniae documentée sur deux séries d'hémocultures, sans autre foyer que le foyer pulmonaire."
+   }
+  ]
+ }
+}

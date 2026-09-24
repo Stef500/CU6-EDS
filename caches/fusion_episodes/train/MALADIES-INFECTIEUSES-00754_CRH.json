@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     836,
+     845,
+     851,
+     852,
+     858
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "de point de départ pulmonaire",
+    "justification": "Pneumopathie COVID-19 avec insuffisance respiratoire aiguë et syndrome de détresse respiratoire aiguë modéré, compliquée d'une bactériémie non compliquée à Streptococcus pneumoniae de point de départ pulmonaire."
+   }
+  ]
+ }
+}

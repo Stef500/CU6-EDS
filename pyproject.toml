@@ -1,0 +1,77 @@
+[project]
+name = "cu6"
+version = "0.2.0"
+description = "Extraction de triplets bacteriemie / bacterie / site primaire (CU6) sur BactHub et PARHAF : regles, NER, LLM local."
+readme = "README.md"
+license = "CC-BY-4.0"
+license-files = ["LICENSE", "src/cu6/vendor/ezannot/LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+    "boolean-py>=5.0",
+    "click>=8.3.1",
+    "datasets",  # telechargement PARHAF depuis le Hub
+    "dkpro-cassis>=0.9",  # CAS JSON Inception (gold)
+    "edsnlp[ml]>=0.20.0",  # 0.17 est compile contre spaCy 3.7 : incompatible ABI avec spaCy 3.8
+    "flashtext>=2.7",
+    "fr-core-news-sm",  # modele spaCy du moteur de regles, wheel GitHub via [tool.uv.sources]
+    "huggingface-hub",  # telechargement du modele NER
+    "litellm>=1.50.0",  # plafonne a 1.82.6 par promptify v3 (contrainte transitive)
+    "loguru>=0.7.3",
+    "nltk>=3.9.2",
+    "openpyxl>=3.1.5",
+    "pandas>=3.0.0",
+    "promptify",
+    "pyarrow",
+    "pydantic>=2",
+    "python-dotenv>=1.2.2",
+    "scipy>=1.10",  # affectation optimale gold / predictions (evaluation)
+    "seaborn>=0.13.2",  # importe par ezannot
+    "simstring-pure>=1.0.0",
+    "six>=1.17.0",  # importe par ezannot
+    "spacy>=3.8.11",
+    "tqdm>=4.67.1",
+]
+
+[project.scripts]
+cu6 = "cu6.cli:cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cu6"]
+
+# promptify v3 (API Task + schema Pydantic + backend LiteLLM) n'est que sur GitHub main :
+# PyPI sert encore la 2.0.2 (ancienne API, sdist casse).
+[tool.uv.sources]
+promptify = { git = "https://github.com/promptslab/Promptify.git" }
+fr-core-news-sm = { url = "https://github.com/explosion/spacy-models/releases/download/fr_core_news_sm-3.8.0/fr_core_news_sm-3.8.0-py3-none-any.whl" }
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-cov", "ruff", "pre-commit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Avertissements de code tiers, hors de notre portee : rich-logger (dependance d'edsnlp) utilise
+# encore l'API pydantic v1 ; ezannot (copie non modifiee) ecrit ses regex sans prefixe r.
+filterwarnings = [
+    "ignore::pydantic.warnings.PydanticDeprecatedSince20:rich_logger.*",
+    "ignore:invalid escape sequence:DeprecationWarning",
+]
+
+[tool.coverage.run]
+source = ["cu6"]
+omit = ["*/cu6/vendor/*"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["src/cu6/vendor"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W605", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+# gabarit HTML/JS et jeux de donnees de test sur une ligne
+"src/cu6/evaluation/rapport_html.py" = ["E501"]
+"tests/test_rapport_html.py" = ["E501"]

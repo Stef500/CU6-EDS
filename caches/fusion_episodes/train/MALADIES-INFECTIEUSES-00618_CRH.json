@@ -1,0 +1,32 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1633,
+     1641,
+     1646,
+     1647,
+     1648,
+     1649,
+     1651,
+     1658,
+     1660,
+     1661,
+     1665,
+     1670,
+     1672,
+     1675,
+     1676,
+     1683,
+     1685,
+     1686
+    ],
+    "bacterie": "SAMS",
+    "site_primaire": "cathéter de dialyse",
+    "justification": "Foyer local très évocateur au niveau de l'orifice du cathéter de dialyse (inflammation, douleur, pus) avec culture monomicrobienne à SAMS : porte d'entrée retenue au niveau du cathéter de dialyse."
+   }
+  ]
+ }
+}

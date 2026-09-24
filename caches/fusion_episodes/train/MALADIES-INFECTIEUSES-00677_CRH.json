@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1767,
+     1784
+    ],
+    "bacterie": "Staphylococcus capitis",
+    "site_primaire": "VVP",
+    "justification": "Hémocultures sur VVP et culture de VVP du 06/10 positives à Staphylococcus capitis méti-S"
+   }
+  ]
+ }
+}

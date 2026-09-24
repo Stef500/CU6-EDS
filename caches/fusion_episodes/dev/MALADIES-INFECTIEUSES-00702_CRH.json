@@ -1,0 +1,18 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1016,
+     1028,
+     1032,
+     1040
+    ],
+    "bacterie": "Streptococcus pneumoniae",
+    "site_primaire": "point de départ pulmonaire",
+    "justification": "Le tableau est celui d'une pneumopathie communautaire lobaire droite fébrile sur infection grippale A (H1N1), compliquée d'un sepsis avec bactériémie à Streptococcus pneumoniae de point de départ pulmonaire, sans signe d'endocardite ni d'infection profonde compliquée."
+   }
+  ]
+ }
+}

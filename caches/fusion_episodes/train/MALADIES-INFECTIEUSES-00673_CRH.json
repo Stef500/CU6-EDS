@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1973,
+     1997,
+     2006
+    ],
+    "bacterie": "Staphylococcus lugdunensis",
+    "site_primaire": "porte d'entrée cutanée",
+    "justification": "Hémocultures (Cocci Gram + en amas, Staphylococcus lugdunensis), septicémie et Bactériémie à Staphylococcus lugdunensis avec porte d'entrée cutanée."
+   }
+  ]
+ }
+}

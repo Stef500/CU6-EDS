@@ -1,0 +1,13 @@
+{
+  "model": "gpt-5",
+  "reponse": {
+    "triplets": [
+      {
+        "bacteriemie": "Sepsis sur pyélonéphrite aiguë droite compliquée avec bactériémie à Escherichia coli d'origine urinaire",
+        "bacterie": "Escherichia coli",
+        "site_primaire": "d'origine urinaire",
+        "evidence": "Sepsis sur pyélonéphrite aiguë droite compliquée avec bactériémie à Escherichia coli d'origine urinaire, chez un patient de 83 ans présentant une uropathie obstructive modérée et une cardiopathie valvulaire avec prothèse mécanique aortique en place."
+      }
+    ]
+  }
+}

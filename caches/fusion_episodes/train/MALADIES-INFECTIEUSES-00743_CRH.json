@@ -1,0 +1,19 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     797,
+     799,
+     801,
+     802,
+     807
+    ],
+    "bacterie": "SAMS",
+    "site_primaire": null,
+    "justification": "Hémocultures: 2 flacons/2 à Staphylococcus aureus méticilline sensible ; hémocultures positives à SAMS ; Bactériémie soutenue à SAMS."
+   }
+  ]
+ }
+}

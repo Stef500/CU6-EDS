@@ -1,0 +1,17 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     736,
+     730,
+     733
+    ],
+    "bacterie": "E. coli",
+    "site_primaire": "Pneumopathie d'inhalation",
+    "justification": "Toutes les mentions concernent 'E. coli', avec pour 730 et 733 le site 'Pneumopathie d'inhalation'."
+   }
+  ]
+ }
+}

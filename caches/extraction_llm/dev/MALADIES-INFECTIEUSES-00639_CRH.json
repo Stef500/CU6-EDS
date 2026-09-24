@@ -1,0 +1,13 @@
+{
+  "model": "gpt-5",
+  "reponse": {
+    "triplets": [
+      {
+        "bacteriemie": "Septicémie",
+        "bacterie": "Enterobacter aerogenes et Bacteroides fragilis",
+        "site_primaire": "point de départ digestif (translocation digestive basse à partir d'hémorroïdes)",
+        "evidence": "• Septicémie à Enterobacter aerogenes et Bacteroides fragilis à point de départ digestif (translocation digestive basse à partir d'hémorroïdes), traitée par TAZOCILLINE + FLAGYL pendant 7 jours."
+      }
+    ]
+  }
+}

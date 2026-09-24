@@ -1,0 +1,16 @@
+{
+ "model": "gpt-5",
+ "reponse": {
+  "episodes": [
+   {
+    "mentions": [
+     1216,
+     1221
+    ],
+    "bacterie": "Achromobacter xylosoxidans",
+    "site_primaire": "Pyélonéphrite aiguë",
+    "justification": "Pyélonéphrite aiguë bactériémiante, Hémocultures positives au même germe 29/09."
+   }
+  ]
+ }
+}
