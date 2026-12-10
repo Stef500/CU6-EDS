@@ -67,6 +67,7 @@ ESPECE_CORRIGEE: dict[str, str] = {
     "koserii": "koseri",
     "clocae": "cloacae",
     "enteriditis": "enteritidis",
+    "inlfluenzae": "influenzae",
 }
 
 # Alias manuels (mention nettoyee -> canonique). Priment sur la derivation automatique.

@@ -48,6 +48,7 @@ GAZETTEER = Path(__file__).resolve().parent / "donnees" / "gazetteer.txt"
         ("M. morganii", "morganella morganii"),
         ("Morganella morgani", "morganella morganii"),
         ("H.influenzae", "haemophilus influenzae"),
+        ("Haemophilus Inlfluenzae", "haemophilus influenzae"),
         ("Citrobacter koserii", "citrobacter koseri"),
         ("C. koserii", "citrobacter koseri"),
         ("E. clocae", "enterobacter cloacae"),
