@@ -79,6 +79,9 @@ def tables_depuis_cas(dossier: Path) -> dict[str, pd.DataFrame]:
 
     ``%ID`` du CONCEPT = span_id ; ``@Governor`` = target_term_id ; ``@Dependent`` = source_term_id ;
     sofa = full_text. Les attributs de relation absents valent None.
+
+    Lit aussi un CAS enrichi par ``cu6.gold.cas`` : les copies de CONCEPT (``COPIE_DE``) sont
+    ecartees et leurs relations ramenees au CONCEPT d'origine, comme dans l'annotation humaine.
     """
     import cassis
     import pandas as pd
@@ -94,7 +97,14 @@ def tables_depuis_cas(dossier: Path) -> dict[str, pd.DataFrame]:
         with chemin.open(encoding="utf-8") as f:
             cas = cassis.load_cas_from_json(f)
         docs.append({"report": report, "full_text": cas.sofa_string})
-        for fs in sorted(cas.select(TYPE_CONCEPT), key=lambda x: x.xmiID):
+        origines = {}  # copie de CONCEPT -> CONCEPT d'origine
+        tous = {fs.xmiID: fs for fs in cas.select(TYPE_CONCEPT)}
+        for fs in tous.values():
+            if (orig := getattr(fs, "COPIE_DE", None)) and orig in tous:
+                origines[fs.xmiID] = tous[orig]
+        for fs in sorted(tous.values(), key=lambda x: x.xmiID):
+            if fs.xmiID in origines:
+                continue
             spans.append(
                 {
                     "report": report,
@@ -109,6 +119,7 @@ def tables_depuis_cas(dossier: Path) -> dict[str, pd.DataFrame]:
             )
         for fs in sorted(cas.select(TYPE_RELATION), key=lambda x: x.xmiID):
             dep, gov = fs.Dependent, fs.Governor
+            dep, gov = origines.get(dep.xmiID, dep), origines.get(gov.xmiID, gov)
             relations.append(
                 {
                     "report": report,

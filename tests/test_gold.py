@@ -9,7 +9,7 @@ from typing import Any
 import pandas as pd
 import pytest
 
-from cu6 import config, llm_client
+from cu6 import config, corpus, llm_client
 from cu6.corpus import COLONNES_RELATIONS, COLONNES_SPANS, TYPE_CONCEPT, TYPE_RELATION
 from cu6.gold import cas as gc
 from cu6.gold import episodes as eg
@@ -412,27 +412,21 @@ def test_integration_00562(tmp_path: Path) -> None:
 
     with out.open(encoding="utf-8") as f:
         cas = cassis.load_cas_from_json(f)
-    trip = sorted(cas.select(gc.TYPE_TRIPLET), key=lambda x: x.begin)
-    assert len(trip) == 6
-    t1087 = next(x for x in trip if x.bacteriemie.xmiID == 1087)
-    assert t1087.get_covered_text() == "bactériémie"
-    assert [b.xmiID for b in t1087.bacteries.elements] == [1088]
-    assert t1087.sites_text == "pneumopathie franche lobaire aiguë droite"
-    assert t1087.sites_categorie == "respiratoire"
-    t1099 = next(x for x in trip if x.bacteriemie.xmiID == 1099)
-    assert t1099.bacteries is None and t1099.sites is None and t1099.bacteries_text == ""
-    eps = list(cas.select(gc.TYPE_EPISODE))
-    assert len(eps) == 6 and all(e.source == "fallback" for e in eps)
-    assert {e.bacteriemie_text for e in eps} >= {"SIRS d'origine infectieuse", "Hémocultures positives"}
-    assert all(e.mentions_text == e.bacteriemie_text for e in eps)  # 1 mention par episode en fallback
-    e1087 = next(e for e in eps if e.begin == t1087.begin)
-    assert [b.xmiID for b in e1087.bacteries.elements] == [1088] and e1087.polymicrobien is False
-    assert e1087.bacteries_text == e1087.bacterie_text and e1087.bacteries_espece
-    # rien d'autre n'a change : memes CONCEPT/RELATIONS, meme texte
+    assert cas.sofa_string == full_text
+    golds = [next(iter(cas.select(f"{gc.PREFIXE_EPISODE}{n}_GOLD"))) for n in range(1, 7)]
+    assert len(golds) == 6 and all(len(list(cas.select(f"{gc.PREFIXE_EPISODE}{n}"))) == 1 for n in range(1, 7))
+    concepts = {c.xmiID: c for c in cas.select(TYPE_CONCEPT)}
+    n1087 = concepts[1087].ELEMENT_EPISODE
+    assert n1087 > 0 and concepts[1087].PRINCIPALE == gc.PRINCIPALE
+    assert n1087 == concepts[1088].ELEMENT_EPISODE and concepts[1086].PRINCIPALE == gc.PRINCIPALE
+    g1087 = golds[n1087 - 1]
+    assert g1087.site_categorie == "respiratoire" and g1087.polymicrobien is False and g1087.bacteries_espece
+    assert "pneumopathie franche lobaire aiguë droite" in g1087.triplet_gold
+    # les tables relues depuis le CAS enrichi sont celles de l'annotation humaine
+    tables = corpus.tables_depuis_cas(out.parent)
     orig = json.loads(CAS_00562.read_text(encoding="utf-8"))
     n_orig = sum(1 for fs in orig["%FEATURE_STRUCTURES"] if fs["%TYPE"] in (TYPE_CONCEPT, TYPE_RELATION))
-    assert len(list(cas.select(TYPE_CONCEPT))) + len(list(cas.select(TYPE_RELATION))) == n_orig
-    assert cas.sofa_string == full_text
+    assert len(tables["spans"]) + len(tables["relations"]) == n_orig
 
 
 @integration

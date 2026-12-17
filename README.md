@@ -198,7 +198,25 @@ Construit la référence à partir des annotations humaines. À lancer une fois 
    L'épisode reçoit toutes les bactéries reliées à ses mentions, une par espèce : la liste vient des
    annotations, pas de la réponse du LLM, et ne dépend donc pas de l'âge du cache.
 4. Un fichier Inception par CR, pour la relecture : export PARHAF enrichi s'il est présent, fichier
-   créé depuis les mentions pour BactHub.
+   créé depuis les mentions pour BactHub. Il porte le format de la plateforme d'annotation :
+   - sur chaque mention (`CONCEPT`) : `ELEMENT_EPISODE` (numéro d'épisode, 0 hors épisode),
+     `ELEMENT_TRIPLET` (numéro du triplet dans l'épisode) et `PRINCIPALE = Retenue_pour_triplet` sur
+     l'ancre, les bactéries et le site retenus ;
+   - un calque `EPISODE_n` par épisode (un triplet par entrée) et un calque `EPISODE_n_GOLD`
+     (`triplet_gold`, `bacteries_espece`, `site_categorie`, `polymicrobien`, `justification`).
+
+   Une mention ne porte qu'un numéro de triplet : une bactérie ou un site relié à deux triplets est
+   copié (mêmes positions, `COPIE_DE` = id d'origine) et la relation du second triplet pointe vers la
+   copie. Ces copies n'existent pas dans l'annotation humaine : `corpus.tables_depuis_cas` les écarte
+   et ramène leurs relations à la mention d'origine, si bien que des tables tirées des CAS enrichis
+   restent identiques à celles des exports d'origine.
+
+Après relecture dans Inception, le gold corrigé se relit depuis les CAS :
+
+```bash
+uv run python -m cu6.gold.depuis_cas data/gold/parhaf/cas/DEV data/gold/parhaf/dev_episodes_cas.jsonl
+uv run cu6 --corpus parhaf evaluer --split dev --gold data/gold/parhaf/dev_episodes_cas.jsonl
+```
 
 Pour PARHAF, les regroupements de `train` et `dev` faits par gpt-5 sont versionnés dans `caches/` et
 servent de référence quel que soit le modèle local : le gold PARHAF reste celui des scores publiés.
@@ -291,7 +309,7 @@ src/cu6/
   normalisation/
     bacterie.py       ramène une mention de bactérie à son espèce (« E. coli » -> « escherichia coli »), découpe « X et Y »
     site.py           ramène un site à l'une des 16 catégories anatomiques
-  gold/               episodes.py, cas.py (fichiers Inception), generer.py (commande cu6 gold)
+  gold/               episodes.py, cas.py (fichiers Inception), depuis_cas.py (gold relu dans Inception), generer.py (commande cu6 gold)
   evaluation/         metriques.py (appariement, P/R/F1, rapports), rapport_html.py
   ressources/         données lues par le code
   vendor/ezannot/     moteur de règles ezannot, bibliothèque tierce copiée telle quelle

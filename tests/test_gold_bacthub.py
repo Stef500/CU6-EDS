@@ -13,7 +13,7 @@ from cu6.corpus import TYPE_CONCEPT, ecrire_jsonl, lire_jsonl
 from cu6.evaluation.metriques import evaluer_split
 from cu6.evaluation.rapport_html import generer_page
 from cu6.gold import episodes as eg
-from cu6.gold.cas import TYPE_EPISODE, TYPE_TRIPLET
+from cu6.gold.cas import PREFIXE_EPISODE
 from cu6.gold.generer import generer_gold
 
 LIGNES = [
@@ -134,7 +134,10 @@ def test_chaine_gold_evaluation_page(monkeypatch: pytest.MonkeyPatch) -> None:
         cas = cassis.load_cas_from_json(f)
     assert cas.sofa_string == TEXTE
     assert {c.LABEL for c in cas.select(TYPE_CONCEPT)} >= {"Bacteriemie", "Site_secondaire"}
-    assert len(list(cas.select(TYPE_TRIPLET))) == 2 and len(list(cas.select(TYPE_EPISODE))) == 1
+    assert [len(list(cas.select(f"{PREFIXE_EPISODE}1{s}"))) for s in ("", "_GOLD")] == [2, 1]
+    (gold,) = cas.select(f"{PREFIXE_EPISODE}1_GOLD")
+    assert gold.site_categorie == "urinaire" and gold.polymicrobien is False
+    assert {c.xmiID for c in cas.select(TYPE_CONCEPT) if c.ELEMENT_EPISODE == 1} >= {1, 6}
 
     prediction = {
         "report": "cr",
